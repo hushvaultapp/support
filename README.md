@@ -1,0 +1,2 @@
+# support
+Hushvault support page
